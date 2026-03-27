@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Z9MzHuPaFnc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Home\\Desktop\\BYU IDAHO 4 SEMESTER\\CSE325\\week4\\CSE325-week4\\CSE325-week4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Home\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.5\\microsoft.aspnetcore.app.internal.assets.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

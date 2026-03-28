@@ -15,6 +15,7 @@ C:\Users\Home\Desktop\BYU IDAHO 4 SEMESTER\CSE325\week4\CSE325-week4\obj\Debug\n
 C:\Users\Home\Desktop\BYU IDAHO 4 SEMESTER\CSE325\week4\CSE325-week4\obj\Debug\net10.0\CSE325-week4.AssemblyInfo.cs
 C:\Users\Home\Desktop\BYU IDAHO 4 SEMESTER\CSE325\week4\CSE325-week4\obj\Debug\net10.0\CSE325-week4.csproj.CoreCompileInputs.cache
 C:\Users\Home\Desktop\BYU IDAHO 4 SEMESTER\CSE325\week4\CSE325-week4\obj\Debug\net10.0\CSE325-week4.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Home\Desktop\BYU IDAHO 4 SEMESTER\CSE325\week4\CSE325-week4\obj\Debug\net10.0\CSE325-week4.sourcelink.json
 C:\Users\Home\Desktop\BYU IDAHO 4 SEMESTER\CSE325\week4\CSE325-week4\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\Home\Desktop\BYU IDAHO 4 SEMESTER\CSE325\week4\CSE325-week4\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\Home\Desktop\BYU IDAHO 4 SEMESTER\CSE325\week4\CSE325-week4\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json

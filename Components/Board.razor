@@ -11,7 +11,7 @@
         }
     </style>
 </HeadContent>
-
+<h1>Estefanía Ortiz</h1>
 <nav>
     @for (byte i = 0; i < 7; i++)
     {
@@ -43,6 +43,15 @@
         <span class="@pieces[i]"></span>
     }
 </div>
+
+<h4>Moves History</h4>
+
+<ul>
+    @foreach (var move in moves)
+    {
+        <li>@move</li>
+    }
+</ul>
 
 @code {
     private string[] pieces = new string[42];
@@ -82,6 +91,7 @@
             var player = State.PlayerTurn;
             var turn = State.CurrentTurn;
             var landingRow = State.PlayPiece(col);
+            moves.Add($"Move {moves.Count + 1}: Player {player} → Column {col}, Row {landingRow}");
 
             pieces[turn] = $"player{player} col{col} drop{landingRow}";
         }
@@ -97,6 +107,7 @@
             GameState.WinState.Tie => "It's a tie!",
             _ => ""
         };
+
     }
 
     void ResetGame()
@@ -105,5 +116,8 @@
         winnerMessage = string.Empty;
         errorMessage = string.Empty;
         pieces = new string[42];
+        moves.Clear();
     }
+
+    private List<string> moves = new List<string>();
 }

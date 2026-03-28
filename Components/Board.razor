@@ -46,6 +46,7 @@
 
 <h4>Moves History</h4>
 
+// This section displays the history of moves made during the game.
 <ul>
     @foreach (var move in moves)
     {
@@ -91,6 +92,7 @@
             var player = State.PlayerTurn;
             var turn = State.CurrentTurn;
             var landingRow = State.PlayPiece(col);
+            // Record the move in the moves history list.
             moves.Add($"Move {moves.Count + 1}: Player {player} → Column {col}, Row {landingRow}");
 
             pieces[turn] = $"player{player} col{col} drop{landingRow}";
@@ -119,5 +121,6 @@
         moves.Clear();
     }
 
+    // This list will store the history of moves made during the game.
     private List<string> moves = new List<string>();
 }
